@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>陈晓卿 × 罗永浩｜一直被命运推着走：从新闻、摄影到美食纪录片，以及南北饮食的权力史</title>
+<style>
+:root{--fs:20px;--fg:#1c1c1e;--bg:#fbfaf7;--muted:#6b6b70;--line:#e3ded3;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+ font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Hiragino Sans GB",sans-serif;
+ line-height:1.85;-webkit-text-size-adjust:100%}
+header{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.96);border-bottom:1px solid var(--line);
+ backdrop-filter:blur(8px)}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+.hd{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:10px 0}
+.hd h1{font-size:1rem;margin:0;font-weight:600;color:var(--muted)}
+.ctrl{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.ctrl .label{font-size:.8rem;color:var(--muted)}
+button{font:inherit;font-size:.82rem;padding:5px 10px;border:1px solid var(--line);background:#fff;
+ color:var(--fg);border-radius:999px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+button:focus-visible{outline:3px solid #c9a06a;outline-offset:2px}
+#reader{max-width:760px;margin:0 auto;padding:22px 18px 80px;font-size:var(--fs);
+ max-height:calc(100vh - 118px);overflow-y:auto}
+#reader h2{font-size:1.35em;margin:1.6em 0 .6em;padding-bottom:.3em;border-bottom:2px solid var(--line)}
+#reader h3{font-size:1.12em;margin:1.3em 0 .4em;color:var(--accent)}
+#reader p{margin:.75em 0}
+#reader p,#reader li,#reader blockquote{overflow-wrap:anywhere;word-break:break-word}
+#reader blockquote{margin:1em 0;padding:.6em 1em;border-left:4px solid var(--accent);
+ background:#f3efe6;color:#4a4a4e;font-size:.92em}
+#reader ul{padding-left:1.3em}
+#reader a{color:var(--accent)}
+.tablecards{display:grid;gap:10px;margin:1em 0}
+.card{border:1px solid var(--line);border-radius:10px;background:#fff;padding:10px 12px}
+.card .row{display:flex;gap:10px;padding:3px 0;border-bottom:1px dashed var(--line);font-size:.9em}
+.card .row:last-child{border-bottom:0}
+.card .k{color:var(--muted);min-width:5.5em}
+.card .v{flex:1}
+nav.toc{margin:14px 0 6px;border:1px solid var(--line);border-radius:10px;background:#fff}
+nav.toc summary{cursor:pointer;padding:10px 12px;font-weight:600}
+nav.toc ol{margin:0;padding:4px 12px 12px 30px}
+nav.toc li{margin:4px 0}
+nav.toc a{color:var(--accent);text-decoration:none}
+footer{max-width:760px;margin:0 auto;padding:0 18px 40px;color:var(--muted);font-size:.8rem}
+@media (max-width:520px){:root{--fs:18px}body{line-height:1.8}#reader{max-height:none;overflow:visible}}
+@media (min-width:1024px){:root{--fs:22px}#reader{max-width:820px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap hd">
+  <h1>陈晓卿 × 罗永浩｜一直被命运推着走：从新闻、摄…</h1>
+  <div class="ctrl" role="group" aria-label="字号">
+   <span class="label">字号</span>
+   <button data-size="auto" aria-pressed="true">随宽度</button>
+   <button data-size="0.9" aria-pressed="false">90%</button>
+   <button data-size="1" aria-pressed="false">100%</button>
+   <button data-size="1.15" aria-pressed="false">115%</button>
+   <button data-size="1.3" aria-pressed="false">130%</button>
+   <button data-size="1.5" aria-pressed="false">150%</button>
+   <span class="label" id="cur">当前：随宽度</span>
+  </div>
+ </div>
+</header>
+<main id="reader" tabindex="0">
+<nav class="toc"><details open><summary>目录</summary><ol id="toclist"></ol></details></nav>
+<blockquote>- **节目**：罗永浩的十字路口（2026-11-17）</blockquote>
+<blockquote>- **时长**：约 259 分钟（4 小时 19 分）</blockquote>
+<blockquote>- **来源**：小宇宙官方单集 https://www.xiaoyuzhoufm.com/episode/6afbb377fe62f8f52c4c4f3a</blockquote>
+<blockquote>- **嘉宾**：陈晓卿（纪录片导演，《舌尖上的中国》《风味人间》总导演）；主持：罗永浩</blockquote>
+<blockquote>- **材料类型**：Whisper 完整中文转录稿（00:00:00–04:19:03，26 个 10 分钟分片），非官方逐字稿</blockquote>
+<blockquote>- **说明**：转录在约 01:23–01:30、01:46–01:50 等处出现 Whisper 重复循环，该段内容缺失，笔记未引用亦未补写；人名、片名经语义校正，无法确认者标注「（音）」。</blockquote>
+<p>四小时十九分钟里，陈晓卿几乎没讲「我怎么拍出了《舌尖上的中国》」这种成功学叙事。他讲的是：一个想当作家的安徽县城少年，怎么被父亲改志愿、被学校改专业、被电视台分配岗位，一步步走到美食纪录片这条他「本来已经放弃希望」的路上。他自称「顺水行舟的人」——不跟命运争方向，但把水流经过的每件事都做成值得投入的事。这期也是两个中年吃货的一次长谈：食物的部分足够专业，但真正的线索是时间、故乡、迁徙，以及人如何被命运捉弄又被它塑造。</p>
+<h2>一、核心观点</h2>
+<p><strong>1. 他的&quot;早慧&quot;不是父母教的，是那个年代把一个精英教师群落空投进了小县城</strong></p>
+<p>陈晓卿反复把功劳推给环境而非父母。他父母都是中学教师，但他强调&quot;我父母从来没教过我一节课&quot;[00:05:45]，甚至父亲被同事请去代课都拒绝，理由是&quot;我孩子在呢……看到我他会笑场&quot;[00:06:14]。真正塑造他的是院子的构成：他家所在的那个院子七户人家，&quot;硕士是九个&quot;[00:30:28]，母亲把这当成&quot;最光彩的一件事&quot;。邻居熊海家从北京来，父亲熊天忆（音）是淮北煤炭师范大学数学系主任、九三学社成员，家里订得到当时不开放的《参考消息》，用的是尼龙蚊帐；他的英语老师是上海人，其师是《了不起的盖茨比》的老一辈译者[00:12:15]。这批人本是上海、无锡、南京的教师，&quot;下放&quot;到县中后又被抽调到重点中学。所以他的结论很干脆——&quot;我们得益于时代&quot;[00:11:47]，自己考上广院&quot;太不算什么了&quot;[01:31:36]。</p>
+<p><strong>2. 作家梦、新闻系、摄影、纪录片：没有一步是他自己选的，他的办法是&quot;顺从地把它做成热爱&quot;</strong></p>
+<p>他的理想是当作家。初二写的《凤凰山游记》登上了安徽省中学生作文选，学校发喜报、广播站念[00:51:09]；他还写过一个一万多字的小说给同学看，反响平平[00:54:59]。但他&quot;一直没敢给媒体投稿&quot;，理由只有三个字：&quot;害怕&quot;&quot;不自信&quot;[00:53:45]。填志愿是父亲定的——&quot;广播电视嘛，是新出现的，将来可能有希望&quot;[00:55:48]。到校后被通知改专业去摄影，他以为要改播音，还背了几首诗[01:03:55]；父亲把他往身后一引说&quot;我们同意&quot;，&quot;你赶紧闭嘴&quot;[01:04:07]。他毫不掩饰：&quot;我一点都不喜欢摄影，我一丁点都不喜欢摄影&quot;[01:05:20]。真正说服他的是学长一句极务实的话——和平时期学摄影肯定有工作，乱了也能开个照相馆[01:10:26]。他给自己的定性是&quot;我是一个比较顺从的人……时间久了，我会在里面主动地去发现乐趣&quot;[01:13:11]。2002 年在罗马尼亚，他见到一位前电视台中层靠给餐厅拍菜单照片养家，说&quot;你们来了就是我最好的工作&quot;[01:11:44]，这让他彻底认了&quot;一技傍身&quot;这四个字。</p>
+<p><strong>3. 90 年代那个黄金时代是体制给的，而体制也会把它收回去</strong></p>
+<p>他把 90 年代称为中国纪录片&quot;真正的爆发期&quot;&quot;黄金时代&quot;[01:34:38]：《流浪北京》在 90 年左右出现，一批片子在亚广联获奖。他念念不忘的是当时单位的业务气氛——&quot;哪怕你是一个领导，甚至是副台级的领导、台长助理，我们可以一起来看片，每个人都可以发表意见，没有说谁说的就是正确&quot;[01:35:40]。看片范围从新浪潮的《猎河马》《我这个黑人》（音），到苏联反思阿富汗战争的《做年轻人容易》，再到 Michael Moore 的《罗杰和我》[01:35:59]。但同一时期综艺、体育、新闻都在扩张，&quot;电视台在做这种个人视角的纪录片就越来越少了&quot;[01:37:30]；接着&quot;开始做大片了，这大片一做就是个不归路&quot;[01:37:41]。他在体制里做到高级职称，&quot;如果做业务的话，可能也就到这儿了&quot;[01:41:17]，并说&quot;当你一个人在一个机构待的时间足够长了，你会非常困顿&quot;[01:42:13]——他举的例子是老编辑几十年不变的骑车路线：绕菜市场、买点东西回家[01:42:33]。</p>
+<p><strong>4. 纪录片的方法不是&quot;等奇迹&quot;，是把失控拆成&quot;三分之一&quot;</strong></p>
+<p>《森林之歌》（2004—2006）对他是一次方法论换血。此前行业习惯是机器往山里一支就等，&quot;拍了半年回来看看剪，剪不出来那就再拍半年&quot;，他称之为&quot;一个失控的状态&quot;[01:55:47]。新西兰自然历史公司（NHNZ）的史达民、海顿（音）来培训后，流程被改成：前期田野调查三分之一、拍摄三分之一、后期三分之一[01:56:17]。残酷之处在于——&quot;你每一次在山里边几个月不回家，是你自己去做调研的时候观察可以，但是你拍的时候，七天、十天，最长了十五天，你就得回来&quot;，因为&quot;那都是钱&quot;[01:54:56]。结果是&quot;我们前一年都没出片，都是调研、写本子&quot;[01:56:35]，有导演受不了这种长期不开机而辞职[01:54:32]。选谁做田野也有讲究：国内基础科学未必帮得上，&quot;他可能就是农民，他可能就是更知道动物习性的人&quot;[01:57:20]。而对人的拍摄只有一条：建立信任——他拍放牛回家的孩子，先跑到他家另一个门口等，&quot;看都没看，先去把自己打的草放到一边……像我们是空气一样&quot;[01:50:56]，但也绝不找&quot;习惯在镜头前表演的人&quot;[01:51:14]。</p>
+<p><strong>5. 故乡是时间概念，所以&quot;味道变了&quot;一半是地方变了、一半是你变了</strong></p>
+<p>他给出过一个很硬的区分：&quot;你回得去的是你空间意义上的故乡，你回不去的是时间上的故乡&quot;[00:21:46]。最能说明这一点的不是某道菜，而是一群人的眼泪：开放探亲后，他在解州关帝庙拍回乡老兵会餐，吃的是山西的炒糊（音），&quot;突然有一个人哭了，然后第二个人哭了&quot;[00:22:33]——食物把他们送回了时间里。另一面是口味的全面收敛。家乡的冷面&quot;糖和醋加得太多了&quot;，原因很直白：&quot;她要吸引游客呀&quot;[00:19:28]；乐山从零几年到 2010 年前后变成&quot;多糖&quot;&quot;多味精&quot;&quot;加辣&quot;，&quot;它都是麻痹你&quot;[00:20:46]。他给出机制：味觉的区隔太严重，北方&quot;一个地方走 500 公里到另外一个地方，那他就已经完全接受不了了&quot;，南方可能 50 公里就不行，所以&quot;就得找大家的最大公约数，加糖是普遍的&quot;[00:20:14]，&quot;外国人来吃中餐，只要糖醋的 10 个有 9 个都爱吃&quot;[00:20:21]。至于&quot;苦出身才懂吃&quot;的说法，他基本认了——&quot;这是个门槛，我可能到现在都没越过这个门槛&quot;[00:41:08]；罗永浩替他补半句：不过是&quot;留了一些穷的口味偏好&quot;[00:41:12]。</p>
+<p><strong>6. 算法不是&quot;内容问题&quot;，是&quot;人类最聪明的脑子造出来的成瘾装置&quot;，唯一的解法是物理隔离——但他对短视频本身并不悲观</strong></p>
+<p>陈晓卿对短视频平台的评价近乎敬畏：&quot;他人类最聪明的这些脑子设计的这个算法，然后给你推荐那个内容&quot;［02:08:22］。他举 Sam Altman 的例子作证：这位 OpenAI 的 CEO 自认自制力强，好奇装了个 TikTok，&quot;刷了两个通宵以后，他害怕了就卸载了&quot;［02:08:38］。陈晓卿自己的做法更彻底——&quot;我工作必要也看别人手机上，我连装都不会装&quot;［02:09:03］。短剧他也栽过：被剧情引导着装了 App，&quot;然后就看了一个通宵，早晨起来，突然就脸红了，就觉得我怎么能看这么弱智的一个东西，看了八个小时&quot;［02:09:40］，卸载；几个月后因事再装，&quot;那次看了一个小时就卸载了&quot;［02:09:52］。但他明确把&quot;成瘾&quot;与&quot;新艺术形式&quot;分开：每次艺术变革开始时，&quot;开始出来一些大家都瞧不起的东西，但是那个里边，如果长期受欢迎，也能发展出好东西来&quot;［02:10:01］。他用评书作类比——&quot;讲一段很精彩的，结尾一定给你个勾子&quot;［02:10:27］，商业类型片、连续剧都用这招，&quot;这是可以用的，但是你不能满足只有这个抓人，还能配套产出一些优秀的东西&quot;［02:10:36］。所以他给出的是&quot;整体偏乐观&quot;［02:10:42］、只是处在&quot;转型期各种难受&quot;的判断，而不是简单的技术恐惧。</p>
+<p><strong>7. 南北饮食的&quot;粗放/精致&quot;不是口味偏好，是千年权力南压、人口南迁留下的结构性结果；北方菜在竞技场上天然吃亏</strong></p>
+<p>罗永浩问&quot;为什么北方就会更粗放一点，南方又会更精致&quot;，陈晓卿的答案直接落到政治史：&quot;中国的漫长的有皇权的历史，都是北方部族干掉南方部族，然后中原的部族就开始往南再搬，就是很多有文化积累的东西都搬到南方去&quot;［02:28:23］；&quot;更多的北方是留给了游牧民族，他们的生活相对的来说要简单化一些&quot;［02:28:36］。进入民国后皇权没有了，但&quot;政治中心还在北方&quot;，于是&quot;南方更多的是商业的交往，北方的更多的是权力的交往，那这个菜真的做出来不一样&quot;［02:30:17］。他拿自己参加美食竞技节目《一饭封神》的经历作证：&quot;第一轮下来，我就心就冷了——北方菜的厨师这个就没留几个了&quot;［02:28:44］，&quot;那没办法呀，天然吃亏呀&quot;［02:28:56］。他甚至半开玩笑地在台下喊：&quot;留一个吧，你们高抬贵手啊&quot;［02:29:31］。更锋利的一刀砍向官府菜：&quot;官府菜的问题就在于，这不是给人吃的，做不大&quot;［02:30:41］，因为它要的是&quot;稀缺性，或表演稀缺性&quot;；而大众餐饮的逻辑是&quot;一个人来了，吃好吃不好吃；两个人来了，他取一个最大公约数&quot;［02:31:49］。他也提醒：领导的口味不能代表大众，&quot;这个领导他并不能代表大众&quot;［02:31:39］。</p>
+<p><strong>8. 美食家的能力不是&quot;舌头灵&quot;，是把踩坑概率、系统阅读和习性口味三件事叠起来；因此谁都没资格说别人&quot;吃不懂&quot;</strong></p>
+<p>被问到找馆子的诀窍，陈晓卿把神秘感全拆了：&quot;最主要是踩坑，踩得多&quot;［02:49:05］，&quot;你吃了五个，四个难吃，你把好的一个推荐给朋友了……这是基本概率&quot;［02:49:09］。方法论有三条可复述的操作：一是看门口&quot;全是车，又都是本地牌照&quot;［02:50:20］；二是&quot;要看里边说当地话的人人多不多&quot;［02:50:36］；三是看&quot;他点的菜重复率高不高&quot;［02:50:43］——&quot;是不是每桌都点了一两个红烧肚档，这个肯定是他的主打菜&quot;［02:50:56］。他自己&quot;选餐厅就得走两三个，然后选一个吃&quot;［02:51:09］。专业性的另一半是读书：&quot;你得读过烹饪的原理，系统的书&quot;，食品学、食品文化学、食材历史、文人写作各是一个系统，还要跟社会学、医学、商品贸易学碰撞，&quot;越来越复杂&quot;［02:26:21］。但他反复强调口味是被驯化的：&quot;这是食物和人的相互驯化&quot;［02:39:35］，&quot;我只有这个东西吃得起，我慢慢的，我就离不开这个味道&quot;［02:39:47］。正因如此，他对&quot;吃货鄙视链&quot;极不客气：&quot;现在每一个，每一张嘴，就是一个话筒&quot;［02:51:56］，&quot;只能说他不适合你，而不能说你吃不懂这个世界，而且是毫无意义的伤害&quot;［02:52:11］。</p>
+<p><strong>9. 饮食包容度的底层不是修养，是进化史：人类吃腐食写在基因里，发酵是几万年的反复试错；心理上的&quot;恶心&quot;才是唯一障碍</strong></p>
+<p>罗永浩层层加码地试探——臭猪肚、冰岛臭鲨鱼、鲱鱼罐头、不洗干净的大肠——陈晓卿的回答是&quot;我都没有&quot;。他把这件事抬到人类学高度：&quot;那你要知道我们人类吃腐烂的东西是写在基因里的&quot;［03:28:54］，&quot;如果我们不吃腐烂的东西，我们不会像现在生活到现在&quot;［03:28:59］，因为发酵让食物更好消化，才养出了更大的脑容量。他也把&quot;故意不洗肥肠&quot;和&quot;懂不懂吃&quot;切开：他不认同&quot;洗得太干净就没味了&quot;，认为那是被反向驯化，&quot;肥肠最美好的就是它的平滑肌&quot;［03:28:16］；但别人爱吃，&quot;这个就是你要不要尊重你自己的祖先&quot;［03:28:47］。他对&quot;恶心感&quot;的解释很克制：&quot;这所有的发酵的东西都来自于我们反复试错的一个过程，所以它应该是大体都没有问题的，只是你的心理上会觉得它有点恶心&quot;［03:29:33］。绍兴的蒸三臭、臭冬瓜、霉千张在他眼里&quot;多美好，那都是氨基酸&quot;［03:30:01］，反倒是朝鲜族的青麸酱（音）他吃不了——包容度极高，但不是无底线。他也承认拍片有伦理边界：&quot;我们没有太多的杀生的镜头&quot;［03:25:32］，哺乳类动物的切割镜头&quot;一个都没有&quot;［03:25:44］。</p>
+<p><strong>10. 他不接受&quot;如果重来&quot;这种假设：人生是被安排着往前走的，但每一步都被他做成了下一步的台阶——&quot;这个世界上没有一点时间会被浪费&quot;</strong></p>
+<p>面对&quot;如果能重来一次，还会花十四年做美食吗&quot;，陈晓卿先否掉问题本身：&quot;首先我不赞同这个有可能假设&quot;［04:13:30］，&quot;我是一个随风飘的人，就是肯定是我希望所有的事情都是水到渠成&quot;［04:13:37］。他给出一条完整的因果链：2002 年拍片、报提案，&quot;他也是我一点一点积累的&quot;［04:13:56］，&quot;这个世界上没有一点时间会被浪费&quot;［04:14:00］。他甚至把大学时代的低谷也算进账：高考没考好&quot;陷入第一次自我更新&quot;，大学又陷低谷，站在校园里想&quot;我还要读下去吗&quot;&quot;我在这怎么感觉有点格格不入&quot;［04:15:20］——&quot;其实这些时间都没被浪费，他都是给我积攒了新的力量&quot;［04:15:39］。他自比老司机：&quot;年轻的司机就像罗老师这样，总会冲在前面，但是有点什么东西，就得一脚急刹车&quot;［03:15:46］；&quot;老司机呢，看到前面绿灯还有几秒……看见快要变红灯，那我就不加油，看看旁边的风景&quot;［03:16:01］。这不是消极：罗永浩总结他&quot;干预接受命运的安排，但是在被安排的过程中，你还是把该做的事都做，改变了命运的走向&quot;，他答&quot;是&quot;［04:16:02］。落到具体，就是拖了二十年、重写六遍的《故乡地理》——&quot;我肯定会重新写&quot;［04:09:11］，&quot;保证能看到&quot;［04:09:18］。</p>
+<h2>二、关键问答</h2>
+<p><strong>Q1：你人生最早的记忆是什么？</strong></p>
+<p>A：一个教工宿舍院子：中间一口井，横着那排房子是仓库，周围住的都是老师。他记得下很大的雪，自己跑到院子里拉屎——&quot;我那会儿太小了&quot;，没人管。院里邻居姓段，教他认&quot;亳&quot;字——亳州的亳，&quot;就是毫发无损的毫去了一横&quot;，很容易被念成&quot;毫&quot;。他说自己&quot;认字就比较早&quot;[00:01:24]—[00:02:23]。</p>
+<p><strong>Q2：听说你小时候有&quot;才艺&quot;？</strong></p>
+<p>A：表演项目是背毛主席诗词，从&quot;独立寒秋&quot;一路背到&quot;扫除一切害人虫，全无敌&quot;，&quot;一口气背下来总会得到奖励&quot;[00:02:45]，被大人叫&quot;小星，来一段&quot;。但他强调这些多是家人转述——初中他跟人吹，对方让他背一首，&quot;都忘光了&quot;。所以他感慨：别人帮你建立的记忆还在，托住记忆的那个东西已经消失了[00:03:54]。</p>
+<p><strong>Q3：父母都是老师，他们教过你吗？</strong></p>
+<p>A：一节课都没有。他说父母&quot;从来没有教过我一节课&quot;[00:05:45]，也不在同一所学校。有同事请父亲代课，父亲拒绝，理由是孩子在班上&quot;他会笑场&quot;。他认为父母的教育不在课堂：&quot;他们的知识结构跟别老师的知识结构一模一样&quot;，真正的教育是言行和行动上的[00:07:48]——比如中考失利后父亲那番谈话。</p>
+<p><strong>Q4：中考没考好，父亲跟你说了什么？</strong></p>
+<p>A：父亲第一次把他当成人谈话：以父母的能力，只可能在县城给他找份工作，在粮站开票，当地叫&quot;开飞子&quot;[00:09:20]。他真的跑去看那个人——眉毛都白了，在卖米面的地方开了几十年票，还拍女搬运工、抠鼻屎[00:10:14]。他说&quot;我必须得好好地读书&quot;[00:10:22]，并承认如果那人活得阳光健康，&quot;我可能就去&quot;了。</p>
+<p><strong>Q5：1979 年前后，是什么让你真的开始读书？</strong></p>
+<p>A：是那批从大学放假回来的学生。他父母在安徽省重点中学任教，那个暑假学生从上海、合肥、北京回来。有个在上海学建工的学生，让他&quot;第一次知道还有一种台湾的茶叶叫乌龙茶&quot;[00:14:09]。他把原因归给时代：一批上海、无锡、南京的教师下放到县里，又被抽调进这所重点中学，&quot;我们得益于时代&quot;[00:11:47]。</p>
+<p><strong>Q6：什么时候开始觉得自己是个吃货？</strong></p>
+<p>A：从&quot;别人家做饭香&quot;开始。父母都不擅做饭，父亲常上山垒梯田，母亲过日子仔细，咸鹅要等年节才拿出来[00:37:12]。邻居外婆从澡堂位置的坛子里夹腌得粉红的萝卜给他；第一次吃威化巧克力，&quot;感觉脑袋都是晕的&quot;[00:33:21]；六岁在三里桥跟老爷爷摘枸杞叶，回来焯水凉拌，&quot;我觉得我妈做不了这么好吃的&quot;[00:39:39]。</p>
+<p><strong>Q7：馋被嘲笑过吗？&quot;苦出身&quot;能当美食家吗？</strong></p>
+<p>A：嘲笑很直接——&quot;这孩子不可能有大的出息&quot;&quot;弄点吃的就能把他骗走&quot;[00:40:32]。美食界有种说法：苦出身、没吃过好东西的人不足信。他表示同意：&quot;这是个门槛，我可能到现在都没越过这个门槛&quot;[00:41:08]；罗永浩替他补了一句——只是&quot;留了一些穷的口味偏好&quot;[00:41:12]。他的本事是两头都能吃。</p>
+<p><strong>Q8：作家梦是怎么起来的？为什么没去投稿？</strong></p>
+<p>A：初二那篇《凤凰山游记》登上了安徽省中学生作文选，学校发喜报、广播站念，写的是海拔九十多米的一座小山头[00:51:09]。他写过一万多字的小说给同学看，反响平平。被问为什么从不给媒体投稿，他答得很干脆：&quot;害怕&quot;&quot;不自信&quot;[00:53:45]。他的自我判断是：热爱是真的，自信一直没有建立起来。</p>
+<p><strong>Q9：你那么不喜欢摄影，怎么学下来的？</strong></p>
+<p>A：先是被安排——通知他改专业去摄影，他以为要改播音，还背了几首诗[01:03:55]。大二下他开始给别人拍照赚钱，最猛的一次和同学挣了 70 块，而&quot;一个月生活费才 15 块钱&quot;[01:09:44]。真正定心的是学长一句话：和平时期学摄影肯定有工作，乱了也能开个照相馆[01:10:26]。他说自己是靠这种务实想法入的行。</p>
+<p><strong>Q10：到北京后最大的冲击是什么？</strong></p>
+<p>A：不是震撼。他说&quot;当你对一个城市充满了足够的向往&quot;，带来的可能不是震撼，&quot;完全没有准备才会震撼&quot;[00:58:21]。真正的冲击是自卑：同学家在体育总局，天天穿耐克、阿迪，&quot;一双鞋一二百块&quot;而生活费 15 块[01:00:40]；文化上他能聊托尔斯泰，人家聊卡夫卡[01:02:41]。他承认有一年多不适应。</p>
+<p><strong>Q11：是什么让你真正&quot;看懂&quot;了纪录片？</strong></p>
+<p>A：是伊文斯（伊文思）看他的作业片。他按老师教的规则剪：几秒一个切换，中景特写慎用。伊文斯很生气，&quot;他说你眼睛看见的才是最重要的&quot;[01:21:31]，让他第一次看清专题片和纪录片的差别。导师朱宇军（音）影响更深——只重业务、不做行政领导，他几乎每个作品都先给老师看，&quot;看哭了，我就知道这事成了&quot;[01:34:02]。</p>
+<p><strong>Q12：你怎么看现在的短视频和短剧？</strong></p>
+<p>A：BBC 的 Michael Gunton 说：过去是&quot;把知识放在盘子里端给你&quot;，后来变成知识加戏剧性故事、加视觉奇观，&quot;加一个糖衣送给观众&quot;[02:01:52]。短视频只要刺激和浓缩，&quot;不要起承转合，直接给高潮&quot;[02:03:34]。有导演说这叫&quot;买椟还珠&quot;，&quot;形式有了，内容死了&quot;。他自称&quot;积极的悲观主义者&quot;[02:04:39]。</p>
+<p><strong>Q13：你现在每天看短视频多长时间？这种算法推荐的东西你怎么自处？</strong></p>
+<p>A：他说这几个月为做 AI 视频课程，娱乐性观看&quot;基本没有了&quot;［02:07:59］；此前因工作常年装短视频，看完反馈&quot;就赶紧删掉&quot;［02:08:18］。他认定这是&quot;人类最聪明的这些脑子设计的这个算法&quot;［02:08:22］，并引 Sam Altman 装 TikTok 刷两个通宵后卸载为例［02:08:41］。他的底线是&quot;我连装都不会装&quot;［02:09:03］。</p>
+<p><strong>Q14：你自己有没有被短剧套住过？到什么程度？</strong></p>
+<p>A：有。他刷到一部短剧，&quot;故事本身是反制的，是弱智的一个故事，弱智到你都羞于承认你看过&quot;［02:09:21］，却被引导装了 App，假期&quot;就看了一个通宵&quot;［02:09:38］。早晨起来&quot;突然就脸红了&quot;，自问&quot;我怎么能看这么弱智的一个东西，看了八个小时&quot;［02:09:43］，随即卸载；几个月后再装，&quot;那次看了一个小时就卸载了&quot;［02:09:52］。</p>
+<p><strong>Q15：短视频、短剧成瘾性这么强，精品还有机会出来吗？</strong></p>
+<p>A：他给的是媒介进化论：&quot;每次的艺术形式变革，开始出来一些大家都瞧不起的东西，但是那个里边，如果长期受欢迎，也能发展出好东西来&quot;［02:10:01］。他用评书类比——精彩处&quot;结尾一定给你个勾子&quot;［02:10:27］，商业类型片都靠这招，&quot;这是可以用的，但是你不能满足只有这个抓人&quot;［02:10:36］。所以&quot;我其实整体也是偏乐观的&quot;［02:10:42］。</p>
+<p><strong>Q16：为什么北方饮食偏粗放、南方偏精致？这不是口味问题吧？</strong></p>
+<p>A：根源在政治史。&quot;中国的漫长的有皇权的历史，都是北方部族干掉南方部族，然后中原的部族就开始往南再搬，很多有文化积累的东西都搬到南方去&quot;［02:28:23］；北方更多留给游牧民族，&quot;生活相对的来说要简单化一些&quot;［02:28:36］。民国后政治中心仍在北方，于是&quot;南方更多的是商业的交往，北方的更多的是权力的交往&quot;［02:30:26］，菜的做法由此分岔。</p>
+<p><strong>Q17：你在《一饭封神》里为什么第一轮就&quot;心冷了&quot;？</strong></p>
+<p>A：&quot;第一轮下来，我就心就冷了——北方菜的厨师这个就没留几个了&quot;［02:28:44］，&quot;那没办法呀，天然吃亏呀&quot;［02:28:56］。他还要顾叙事分寸：北方观众若发现后面&quot;也没有我们的菜&quot;会不舒服，所以他&quot;拼命的往台下喊……留一个吧，你们高抬贵手&quot;［02:29:31］。罗永浩当场提醒，这话&quot;北方人听了可能不舒服&quot;。</p>
+<p><strong>Q18：没有大众点评的年代，你找馆子有什么可复制的诀窍？</strong></p>
+<p>A：核心是概率：&quot;最主要是踩坑，踩得多……你吃了五个，四个难吃，你把好的一个推荐给朋友了&quot;［02:49:05］。三条可操作：门口&quot;全是车，又都是本地牌照&quot;［02:50:20］；看&quot;说当地话的人人多不多&quot;［02:50:36］；看&quot;点的菜重复率高不高&quot;，比如每桌都点红烧肚档［02:50:56］。他自己&quot;选餐厅就得走两三个，然后选一个吃&quot;［02:51:09］。</p>
+<p><strong>Q19：口味一旦被&quot;带偏&quot;能纠正过来吗？你那家冷面是不是已经没救了？</strong></p>
+<p>A：他承认没救，且心甘情愿。那家冷面属咸镜道体系，&quot;在贫苦的条件下存续下来的&quot;［02:39:15］，整个朝鲜族体系、韩国、朝鲜&quot;没有人会认可那家的冷面，除了你&quot;［02:39:24］。他归因为驯化：&quot;这是食物和人的相互驯化&quot;［02:39:35］，&quot;我只有这个东西吃得起，我慢慢的，我就离不开这个味道&quot;［02:39:47］。</p>
+<p><strong>Q20：你这辈子真没有吃不了的食材？</strong></p>
+<p>A：他说没有，&quot;只要是有人吃的，我都可以&quot;［03:25:55］。会发怵的是发酵臭猪肚，&quot;刚闻的时候&quot;难受，但&quot;你喝那个汤，是极鲜的味道&quot;［03:26:33］，他拿蓝纹奶酪类比——&quot;堵着鼻子吃，肯定是没问题&quot;［03:26:48］。冰岛臭鲨鱼、鲱鱼罐头&quot;太小意思&quot;［03:27:00］。不洗净的大肠他也吃，只是不认同&quot;洗太干净就没味&quot;［03:28:03］。</p>
+<p><strong>Q21：你们拍过吃虫子吗？听说有一集拍了却没用？</strong></p>
+<p>A：拍过。拍香料时那对夫妇砍开竹子倒出竹虫下锅；拍新食材时拍了基诺族吃蚂蚁，他在芒果树下&quot;就这么一颗一颗的吃……非常美味&quot;［03:24:12］。但播出前&quot;国家公布了新的一批国家保护动物的名录，其中黄金蚁（应为黄猄蚁）赫然在列&quot;［03:25:12］，属二级保护，&quot;花了十几万拍的这个故事，剪掉了&quot;［03:25:22］。</p>
+<p><strong>Q22：探店一直火，你全拒了，为什么这次自己出镜做《我的美食向导》？</strong></p>
+<p>A：因为团队到了瓶颈期，&quot;我们需要做出变化&quot;，而&quot;如果我自己不主动做个示范&quot;，要求别人就是&quot;更扯淡&quot;［03:33:40］。方案是制片人提的，他&quot;一看这个方案，我怎么是我呀&quot;，很为难［03:33:58］。真正说服他的是调研：跟厨师凌晨买菜、借林场山顶土灶做饭，他睡醒后吃到&quot;人生中吃到的最奢侈的一顿饭&quot;［03:36:48］。</p>
+<p><strong>Q23：第二季口碑明显好转，你自己归因是什么？做了什么减法？</strong></p>
+<p>A：归因是减法：&quot;这一季做的时候，没有讲很多那种专业性的东西，这个是有意识调整的&quot;［03:56:08］，&quot;也不再讲一个地方的厚重的历史、文化的沉淀……这一季全拿掉了&quot;［03:56:15］。他复述第一季的失败感：观众刚流完口水，几个文化人坐下&quot;上下五千年，纵横两万里&quot;，观众就想&quot;说点吃的得了&quot;［02:18:35］。</p>
+<p><strong>Q24：如果重来一次，你还会花十四年拍美食吗？</strong></p>
+<p>A：他拒绝假设：&quot;首先我不赞同这个有可能假设&quot;［04:13:30］，&quot;我是一个随风飘的人，肯定是我希望所有的事情都是水到渠成&quot;［04:13:37］。理由是积累：2002 年就拍过美食片、报过提案，&quot;他也是我一点一点积累的&quot;［04:13:56］，&quot;这个世界上没有一点时间会被浪费&quot;［04:14:00］。他也不认为会被美食绑死，举《阿嬷的情书》（音）为例。</p>
+<h2>三、备忘</h2>
+<ul>
+<li>**关键数字**：本期后半段跨 02:09:00–04:19:03；短视频自述&quot;看了八个小时&quot;一个通宵［02:09:43］；第二次装短剧只看一小时就卸载［02:09:52］；Sam Altman 刷 TikTok&quot;两个通宵&quot;［02:08:40］；陈晓卿手机备忘录存过&quot;五千个餐馆&quot;（后掉进黄河），老六手里还留着&quot;两千多条&quot;［02:48:29／02:48:45］；找店概率&quot;吃了五个，四个难吃&quot;［02:49:11］；冷面&quot;两毛六分钱、三两粮票&quot;，四川饭店小吃部麻婆豆腐七毛、宫保鸡丁九毛、荔枝肉片一块二，同学一顿&quot;一人两块钱&quot;［02:36:31–02:36:51］；被剪掉的蚂蚁段落&quot;花了十几万&quot;［03:25:22］；《我的美食向导》一季&quot;六个城市、12集&quot;、平均一城两集［03:51:40］；《故乡地理》&quot;拖了20年、重写六遍&quot;［04:09:07］；每天只吃一顿（中午），自嘲当年是&quot;八顿将军&quot;（一天八顿）［04:04:04／04:04:23］；美食纪录片这条路&quot;十四年&quot;［04:13:10］。</li>
+</ul>
+<ul>
+<li>**人名与校正**：陈晓卿（嘉宾，纪录片导演，安徽灵璧人，转写作&quot;灵壁&quot;）；罗永浩（主持，朝鲜族延边人，转写&quot;严寂人&quot;应作延边人）；蔡澜（转写&quot;蔡兰&quot;）；沈昌文（三联书店前总经理，转写&quot;沈章文&quot;&quot;三连书店&quot;，1998/1999 年结识，常去东单一家酒楼，店名音近&quot;雪原&quot;，已不存）；布罗代尔与年鉴学派（转写&quot;布罗戴尔&quot;，长时段/中时段/短时段）；大卫·爱登堡（转写&quot;艾丁宝爵士&quot;&quot;艾丁宝&quot;）；让·鲁什（法国纪录片导演，转写&quot;让鲁师&quot;，八十多岁在非洲车祸去世）；雅克·贝汉（转写&quot;雅各备汉&quot;，近八十岁去世）；陆庆屹（纪录片导演，《四个春天》，转写&quot;陆庆毅&quot;，被推荐为嘉宾）；罗新（北大历史学家，被推荐为嘉宾）；于谦（转写&quot;余千&quot;，与他同台领 B 站&quot;年度最佳新人奖&quot;）；老六（张立宪，《读库》，其&quot;点出米其林餐厅最难吃三道菜&quot;的梗）；土摩托（袁越）；沈爷（上海美食家，转写作&quot;沈爷定&quot;）；陈立（杭州，美食家/心理学教授，转写&quot;陈丽老师&quot;）；冯唐（提及在其家吃饭）。上述除已注明者外，均为本人名，个别只出现一次且无法确认的按&quot;（音）&quot;处理。</li>
+</ul>
+<ul>
+<li>**片名/节目/书名校正**：《舌尖上的中国》（通篇转写为&quot;舌头上的中国&quot;）；《风味人间》（转写&quot;冯人间&quot;&quot;风味&quot;）；《森林之歌》；《龙脊》（早年纪录片，转写疑似&quot;龙击&quot;）；《一饭封神》（美食竞技综艺，他任评委，转写&quot;一犯封神&quot;）；《我的美食向导》第一、二季；《寻色中国》第二季（他说&quot;下下周&quot;更新，次日要回去配音）［04:04:50］；《故乡地理》（他写了二十年未完成的书，音）；《一臭万年》（一本讲&quot;臭&quot;食的书，他为它主动写序，音）；《阿嬷的情书》（他举例的、由美食纪录片导演拍的另一种故事，音）；《世界嗜臭地图》（导演&quot;陈磊&quot;，音）；&quot;人类星球&quot;&quot;地球脉动/蓝色星球&quot;式的 BBC 自然史野心，以及原本与 BBC 地球部（转写&quot;地球部&quot;&quot;古物星球&quot;）联合开发、因疫情改为独立完成的项目。</li>
+</ul>
+<ul>
+<li>**术语与行话**：咸镜道冷面（朝鲜半岛东北部流派，转写正确但语境需说明）；&quot;习性口味&quot;（他引&quot;习得性口味&quot;，指被生活条件驯化出的口味）［02:39:44］；&quot;官府菜&quot;（权力餐桌，靠稀缺性，做不大）；&quot;最大公约数&quot;（大众餐饮的商业逻辑）；&quot;板朋菜&quot;（音，指&quot;老板朋友的菜&quot;，菜单外或特别做法）［03:46:28］；&quot;国营店&quot;（成都滇味，转写&quot;国饮店&quot;）；&quot;一燃一爆&quot;（音，形容脾气，出现多次，转写&quot;亦然亦爆/一然一爆&quot;）；&quot;黄猄蚁&quot;（转写&quot;黄金蚁&quot;，2021 年前后被列入国家二级保护动物名录，导致整段被剪）［03:25:12］；&quot;青麸酱&quot;（音，朝鲜族发酵酱，他吃不了，转写&quot;青锅酱&quot;）；&quot;鲱鱼罐头&quot;（转写&quot;飞鱼罐头&quot;）；爱斯基摩人的腌海雀（塞进海豹肚子发酵，转写&quot;爱之士鸡膜人……海胞肚&quot;）。</li>
+</ul>
+<ul>
+<li>**值得回看的片段**：① 02:08:20–02:09:10 算法与 Sam Altman 的两个通宵，&quot;我连装都不会装&quot;；② 02:09:15–02:10:00 短剧看八小时后的脸红自嘲，是全片最好的自黑段落；③ 02:10:00–02:10:45 评书&quot;勾子&quot;论，他对新媒介最完整的一次表态；④ 02:24:55–02:25:20 沈昌文那句&quot;凡事属于人的本能的事情，都不应该是羞耻的&quot;，他形容为&quot;五雷轰顶&quot;，是理解他&quot;吃货&quot;身份的关键转折；⑤ 02:28:20–02:29:40 皇权南压解释南北饮食，末尾&quot;留一个吧，你们高抬贵手&quot;极生动；⑥ 02:30:35–02:32:00 官府菜&quot;不是给人吃的，做不大&quot;；⑦ 02:40:00–02:41:20 朋友母亲从长沙回新疆&quot;没有羊肉吃&quot;的故事，是全片最好的驯化例证；⑧ 02:49:00–02:51:20 找馆子三条硬指标，可直接当方法论抄；⑨ 02:51:50–02:52:15 &quot;每一张嘴就是一个话筒&quot;&quot;不能说你吃不懂这个世界&quot;；⑩ 03:23:50–03:25:25 芒果树下吃蚂蚁、蚂蚁蛋爆浆，以及黄猄蚁进保护名录、十几万镜头被剪的反转；⑪ 03:28:40–03:29:45 &quot;吃腐烂写在基因里&quot;的进化论辩护；⑫ 03:35:15–03:37:10 跟厨师买菜、借山顶土灶、&quot;人生中最奢侈的一顿饭&quot;，是他决定出镜的真正动机；⑬ 03:56:05–03:56:35 承认第一季&quot;爹味&quot;、第二季全拿掉历史文化板块；⑭ 04:05:50–04:06:10 &quot;在时间洪流里顺水行走的人，水突然没了，我站在陆地上&quot;——全片最好的一句自我描述；⑮ 04:10:00–04:11:30 清明扫墓时听亲戚在墓前大声说话，他因此想重写《故乡地理》，&quot;既接近真实又比较温暖&quot;；⑯ 04:18:15–04:18:50 推荐嘉宾：陆庆屹、罗新（&quot;中国文笔最好的历史学家&quot;）。</li>
+</ul>
+</main>
+<footer>罗永浩的十字路口 · 陈晓卿、罗永浩 · 259分钟 · 原稿日期 2026-11-17</footer>
+<script>
+(function(){
+ var reader=document.getElementById('reader');
+ var root=document.documentElement;
+ var base=null;
+ function baseSize(){ if(base===null){ base=parseFloat(getComputedStyle(reader).fontSize);} return base; }
+ function apply(v,label){
+   if(v==='auto'){ reader.style.fontSize=''; base=null; }
+   else { reader.style.fontSize=(baseSize()*parseFloat(v))+'px'; }
+   document.getElementById('cur').textContent='当前：'+label;
+   document.querySelectorAll('.ctrl button').forEach(function(b){
+     b.setAttribute('aria-pressed', b.dataset.size===v ? 'true':'false');
+   });
+ }
+ document.querySelectorAll('.ctrl button').forEach(function(b){
+   b.addEventListener('click',function(){ apply(b.dataset.size, b.textContent.trim()); });
+ });
+ window.addEventListener('keydown',function(e){
+   var idx=['auto','0.9','1','1.15','1.3','1.5'];
+   if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;
+   var cur=document.querySelector('.ctrl button[aria-pressed="true"]');
+   var i=idx.indexOf(cur?cur.dataset.size:'auto');
+   i=(e.key==='ArrowRight')?Math.min(idx.length-1,i+1):Math.max(0,i-1);
+   apply(idx[i], idx[i]==='auto'?'随宽度':Math.round(parseFloat(idx[i])*100)+'%');
+ });
+ // TOC
+ var ol=document.getElementById('toclist');
+ reader.querySelectorAll('h2').forEach(function(h,i){
+   if(!h.id) h.id='sec'+i;
+   var li=document.createElement('li');
+   var a=document.createElement('a'); a.href='#'+h.id; a.textContent=h.textContent;
+   li.appendChild(a); ol.appendChild(li);
+ });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gavin Baker｜任何让 AI 慢下来的事都是好事：英伟达估值只有思科当年的 10%–20%</title>
+<style>
+:root{--fs:20px;--fg:#1c1c1e;--bg:#fbfaf7;--muted:#6b6b70;--line:#e3ded3;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+ font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Hiragino Sans GB",sans-serif;
+ line-height:1.85;-webkit-text-size-adjust:100%}
+header{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.96);border-bottom:1px solid var(--line);
+ backdrop-filter:blur(8px)}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+.hd{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:10px 0}
+.hd h1{font-size:1rem;margin:0;font-weight:600;color:var(--muted)}
+.ctrl{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.ctrl .label{font-size:.8rem;color:var(--muted)}
+button{font:inherit;font-size:.82rem;padding:5px 10px;border:1px solid var(--line);background:#fff;
+ color:var(--fg);border-radius:999px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+button:focus-visible{outline:3px solid #c9a06a;outline-offset:2px}
+#reader{max-width:760px;margin:0 auto;padding:22px 18px 80px;font-size:var(--fs);
+ max-height:calc(100vh - 118px);overflow-y:auto}
+#reader h2{font-size:1.35em;margin:1.6em 0 .6em;padding-bottom:.3em;border-bottom:2px solid var(--line)}
+#reader h3{font-size:1.12em;margin:1.3em 0 .4em;color:var(--accent)}
+#reader p{margin:.75em 0}
+#reader p,#reader li,#reader blockquote{overflow-wrap:anywhere;word-break:break-word}
+#reader blockquote{margin:1em 0;padding:.6em 1em;border-left:4px solid var(--accent);
+ background:#f3efe6;color:#4a4a4e;font-size:.92em}
+#reader ul{padding-left:1.3em}
+#reader a{color:var(--accent)}
+.tablecards{display:grid;gap:10px;margin:1em 0}
+.card{border:1px solid var(--line);border-radius:10px;background:#fff;padding:10px 12px}
+.card .row{display:flex;gap:10px;padding:3px 0;border-bottom:1px dashed var(--line);font-size:.9em}
+.card .row:last-child{border-bottom:0}
+.card .k{color:var(--muted);min-width:5.5em}
+.card .v{flex:1}
+nav.toc{margin:14px 0 6px;border:1px solid var(--line);border-radius:10px;background:#fff}
+nav.toc summary{cursor:pointer;padding:10px 12px;font-weight:600}
+nav.toc ol{margin:0;padding:4px 12px 12px 30px}
+nav.toc li{margin:4px 0}
+nav.toc a{color:var(--accent);text-decoration:none}
+footer{max-width:760px;margin:0 auto;padding:0 18px 40px;color:var(--muted);font-size:.8rem}
+@media (max-width:520px){:root{--fs:18px}body{line-height:1.8}#reader{max-height:none;overflow:visible}}
+@media (min-width:1024px){:root{--fs:22px}#reader{max-width:820px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap hd">
+  <h1>Gavin Baker｜任何让 AI 慢下来的事…</h1>
+  <div class="ctrl" role="group" aria-label="字号">
+   <span class="label">字号</span>
+   <button data-size="auto" aria-pressed="true">随宽度</button>
+   <button data-size="0.9" aria-pressed="false">90%</button>
+   <button data-size="1" aria-pressed="false">100%</button>
+   <button data-size="1.15" aria-pressed="false">115%</button>
+   <button data-size="1.3" aria-pressed="false">130%</button>
+   <button data-size="1.5" aria-pressed="false">150%</button>
+   <span class="label" id="cur">当前：随宽度</span>
+  </div>
+ </div>
+</header>
+<main id="reader" tabindex="0">
+<nav class="toc"><details open><summary>目录</summary><ol id="toclist"></ol></details></nav>
+<blockquote>节目：跨国串门儿计划 #866</blockquote>
+<blockquote>发布日期：2026-12-10</blockquote>
+<blockquote>时长：约 32 分钟</blockquote>
+<blockquote>来源：克隆自 Break the Playbook（Break the Playbook with Gavin Baker，原内容更新于 2026-12-08）</blockquote>
+<blockquote>材料类型：Whisper 完整中文转录稿（00:00:00–00:31:51）</blockquote>
+<blockquote>说明：克隆节目为 AI 配音汉化，个别术语可能不顺，下文引用按语义做了校正。</blockquote>
+<h2>一、核心观点</h2>
+<h3>1. 供给端的每一道约束都是防泡沫的安全阀——所以「让 AI 慢下来」是好事</h3>
+<p>主持人给了一个极端假设：如果确定十年期美债收益率会涨到 6%，你对 AI 的基本判断会变吗？Gavin 的回答是「那太好了」——「任何能让 AI 慢下来的事都是好事」。他列了一串别人眼里的坏消息：台积电晶圆不够用、电力不够用、德州出监管暂停令、实际收益率上行、利差扩大、资本成为约束。在他看来这些全都在阻止同一件事——「一个真正的泡沫」。他给泡沫下了个很具体的定义：真正的泡沫不是资本开支高，而是「这些约束一个都不存在」，还在零利率环境里，台积电和存储厂拼命扩产、燃气轮机叶片想造多少造多少、太阳能板随便铺。那种世界才会出现过度建设。所以当下的世界「更平稳、更慢，而且持续得更久」。（00:00:12–00:01:55）</p>
+<h3>2. 英伟达的估值只有思科当年的 10%–20%——贵的是资本开支，不是估值</h3>
+<p>这是全篇最硬的一个数字对比。Gavin 说，看用预期数据还是历史数据，英伟达现在的估值「大概只有思科当年估值的 10% 到 20%」。由此他区分了两种泡沫：估值泡沫和资本开支泡沫。他承认「资本开支和投资上有泡沫」这个说法可以成立，但估值端「我们没有估值泡沫」。逻辑闭环在于：2000 年的思科处在零利率、供给无约束、资本无限供应的环境里，那才是估值被推到极致的前提；而今天利率 5%、利差扩大、扩产处处受限，同样的狂热没有条件把倍数推到当年的水平。换句话说，这轮 AI 行情的风险敞口在「建太多」，不在「买太贵」。（00:00:58–00:01:26）</p>
+<h3>3. 终极的看空理由是：超级智能的经济回报从定义上就不可能知道</h3>
+<p>被要求「纯粹为了好玩」站在聪明空头立场上时，Gavin 没有讲估值、没有讲竞争，而是讲了一个认识论问题：所有看多讨论都默认「超级智能带来的经济回报会非常高」，但「这个经济回报到底是多少，我们从定义上就不可能知道，因为地球上从来没出现过超级智能」。他拿人类最聪明的人做参照——智商大概 230 左右——然后设想一个智商 500 的东西：它能调用人类全部知识，还能「别说专注几个小时，而是能专注好几年」，而人再自律也得吃饭、散步、上厕所。如果这种连续性专注能换来癌症治愈和真正的技术突破，回报会高得离谱；如果人类其实已经把物理、生物、化学的边界推到头了，那超级智能也只是在一个见顶的知识平面上加速。这两种结局的差距就是全部的不确定性，而这个不确定性「从某些角度看，就是终极的看空理由」。（00:03:44–00:05:28）</p>
+<h3>4. 另外两个看空理由更朴素：需求可能提前见顶，以及美国自己把事搞砸</h3>
+<p>第一个是「智商 160 的模型就已经够用了」，而且最终「你能在自己手机上本地跑一个智商 160 的模型」——如果绝大多数任务在端侧就饱和了，云端算力的需求曲线会比武断外推的更早走平。第二个是政策风险，他认为是「实实在在的风险」：美国在 1941 年 12 月 8 日之后那五年做了一串明智决定（将军们打完仗乖乖回来、建国际机构、重建欧洲、把日本变成最亲近的盟友），奠定了后面八九十年；今天同样量级的决定正在做，而他担心「只要监管选错、政策选错，很容易就把这事搞砸」，且「越接近 2028 年，这个风险就越大」。他还补了一个中间态的看空理由：技术扩散总会有供需错配的时点，但「那只是暂时的看空理由」。（00:06:01–00:07:31）</p>
+<h3>5. 他希望走向《文明》系列的富足未来，而且认为两年内就能看出真假</h3>
+<p>被问「我们正在走向哪一种科幻里的未来」，他选伊恩·班克斯的「文明」系列——「所有科幻里最技术乐观的一个富足未来，没有之一」，并明确回答「我觉得会」。他描述的画面是：AI 加机器人（「机器人算是 AI 的衍生品，因为没有 AI 就没有真正好用的机器人」）之后，人类会重新构建对生命和文明的思考方式，治好大部分疾病、殖民整个太阳系。他最喜欢举的例子是小行星采矿——「让看涨黄金的人特别难受，但这是真的」，小行星上有大量黄金，可以拖到地球同步轨道开采。他引贝索斯的乐观定义：地球整个划成人类和生物的居住区，所有重工业搬到太空。落点很克制：不一定是他这代，但「至少我们的孩子能活得长得多」，而且「未来两年就能见分晓，要么会以非常明显的方式真的发生，要么就不会」。（00:07:38–00:09:32）</p>
+<h3>6. 人形机器人：18 个月内就会创造实实在在的经济价值，这次不会重演自动驾驶的拖延</h3>
+<p>主持人拿自动驾驶做对照——那是「比乐观派告诉我们的晚了差不多 15 年才成的事」。「未来 18 个月是被高估还是低估？」Gavin 的回答是「我不觉得被高估了」。他的推理不是乐观口号，而是安全边际的类比：一辆 4000 磅重、能跑到每小时 100 英里的车，安全隐患比人形机器人还多；正因为机器人重、砸到人会伤得很重，所以可以先部署在工业场景，把风险隔离在可控环境里。技术上则是三条线的合流：FSD 上已经取得的很多突破 + 大模型 + 谷歌的 RT（转录为 RTR）这类机器人模型。他还当场把时间算清楚：现在是 2026 年 11 月，18 个月后是 2028 年 4 月，「到那时候，人形机器人已经在创造实实在在的经济价值了」。（00:09:36–00:10:45）</p>
+<h3>7. 决策是可以工程化的：自律的流程、放松到十档、睡前设问、散步</h3>
+<p>主持人问「观察你一周，什么最让你意外」，他的答案是「我有多自律」。他有一套固定节律：每天的流程、每周的流程、每月的流程、每季度的流程，每九个月做一次「白纸推演」把一切从零重想一遍，每周四查内部人买卖。底层信念是「投资很大程度上就是确保正确的信息在正确的时间到你手上」。第二层是 Joshua Waitzkin（转录为 Josh Wittgen）讲的能量刻度盘：很多高成就的人常年跑在六档或七档，「问题在于这样你就没法掉到十」，要冲到十必须先有一段深度放松——看球赛、读书、滑雪、打游戏，把大脑关掉。第三层是睡前给潜意识下指令，「这是我最需要想清楚的问题」，早上醒来往往有新洞察（他说同行让他别在播客上讲这个）。第四层是散步：「我最好的决策从来都是在散步的时候冒出来的」，而且他刻意换路线走。（00:13:41–00:19:51）</p>
+<h3>8. 信念要坚定但不能固执：重仓 + 25 个基点的增量调仓 + 主动邀请别人证明自己错</h3>
+<p>他承认自己「倾向于下重仓」，也点出重仓的真正危险不是波动，而是感情——「如果你拿了很久都不动，就会对这笔仓位产生很深的感情」。解法是几乎总在重仓上一点一点加或减：一个 12% 的仓位两年没动，要一次砍掉是重大心理事件；但「先从减 25 个基点开始」，再 50、再 25，就是贝叶斯更新——「如果发生的事落在这个概率分布之外，你就得认真调整自己的概率分布」。这套方法的另一个支柱是主动制造反对意见：他在 X 上和「15 个匿名 X 账号缠斗」，那些人「显然是聪明的年轻分析师」，可能是他朋友的下属；他从不针对个人，因为「我能做的最有价值的事，就是在亏钱之前意识到自己错了」，而「学习的过程就是发现自己错了」。（00:25:28–00:27:51、00:15:17–00:16:16）</p>
+<h2>二、关键问答</h2>
+<p><strong>Q: 假设你确定十年期美债收益率会涨到 6%，这会改变你对 AI 的基本判断吗？</strong></p>
+<p>A: 短期不会，反而是好消息。他的原话是「任何能让 AI 慢下来的事都是好事」——只要不是让 AI 彻底停下来。晶圆不够、电力不够、德州监管暂停、实际收益率上行、利差扩大、资本变贵，这些约束共同阻止了「真正的泡沫」出现。所以在 6% 的世界里，AI 建设会更慢、更平稳，但持续时间更长，崩掉的概率更低。（00:00:12–00:01:55）</p>
+<p><strong>Q: 你说没有估值泡沫，依据是什么？</strong></p>
+<p>A: 一个横向对比：英伟达现在的估值「大概只有思科当年估值的 10% 到 20%」，无论用预期数据还是历史数据。他承认资本开支层面可能有泡沫，但估值层面没有。2000 年的泡沫前提是零利率 + 供给无约束 + 资本无限，今天这三个前提全部反向，所以倍数推不到当年的高度。（00:00:58–00:01:26）</p>
+<p><strong>Q: 站在聪明空头的立场，最强的看空逻辑是什么？</strong></p>
+<p>A: 不是估值，是认识论：超级智能的经济回报「从定义上就不可能知道」，因为地球上从未出现过超级智能。智商 230 已接近人类上限，而智商 500 的东西可以连续几年高强度盯住一个问题——如果这带来癌症治愈，回报极高；如果人类已把物理化学生物的边界推到头，那就只是一次见顶前的加速。这个不可知本身就是终极看空理由。（00:03:44–00:05:28）</p>
+<p><strong>Q: 除了这个，还有哪些看空理由？</strong></p>
+<p>A: 两个。一是需求端可能提前饱和：智商 160 的模型已经够用，而且最终能在手机上本地跑，云端算力需求曲线会比外推的更早走平。二是美国自己犯错：政策与监管一旦选错，很容易把这件事搞砸，而且越接近 2028 年、国内对 AI 的负面叙事越强，这个风险越大。技术扩散期的供需错配只能算暂时的看空理由。（00:06:01–00:07:31）</p>
+<p><strong>Q: 美国对 AI 的负面叙事，解药是什么？</strong></p>
+<p>A: 他提到中国大约 85% 的人对 AI 看法非常正面，而美国不是。解药是让普通人、尤其是孩子，直接分享 AI 的收益——他高度评价迈克尔·戴尔和郭士纳推动的「特朗普账户」，戴尔夫妇给孩子们捐了 60 多亿美元，孩子能亲眼看着账户滚起来。他甚至设想：公司稀释 0.1%，给全美每个孩子发一份零碎股份，「我一点都不会难过」。（00:01:57–00:03:26）</p>
+<p><strong>Q: 你希望我们走向哪一种科幻里的未来？</strong></p>
+<p>A: 伊恩·班克斯的「文明」系列——他称之为所有科幻里最技术乐观的富足未来，没有之一，并且认为有很大可能会实现。标志性画面包括治愈大部分疾病、殖民太阳系、小行星采矿（他说这个例子最能戳到看多黄金的人）。他引贝索斯的版本：地球整个留给人和其他生物，重工业全部搬到太空。（00:07:38–00:08:58）</p>
+<p><strong>Q: 人形机器人在未来 18 个月是被高估还是低估？</strong></p>
+<p>A: 都没有，他不认为被高估。类比是安全边界：一辆 4000 磅、时速 100 英里的车风险更高，而机器人因为重、砸到人很危险，反而可以先在工业场景部署、把风险关起来。技术上是 FSD 的积累 + 大模型 + 谷歌 RT 类模型三条线合流。他明确给出时点：2028 年 4 月，人形机器人已在创造实实在在的经济价值。（00:09:36–00:10:45）</p>
+<p><strong>Q: 你有什么离经叛道的看法？</strong></p>
+<p>A: 一个跟科技无关的：他认为西方世界需要宗教稍微回归，而且确实在回归，这可能是健康的事。理由不是信仰而是功能：宗教是林迪的，每种人类文化里都有；美国政治碎片化、人们被明知行不通的意识形态吸引，部分原因就是想信点什么。他强调自己「从来没有主动去过任何一种宗教场所」，并说拿掉一样东西前，先该搞清楚它当初为什么在那。（00:10:57–00:11:59）</p>
+<p><strong>Q: 哪种性格让你亏的钱最多，哪种又给了你优势？</strong></p>
+<p>A: 优势是好奇心强、心态开放。亏钱最多的是对估值太敏感——2012 年他管的一支基金持有特斯拉 10% 的股份，而他「最系统性的错误，就是因为担心估值而卖得太早」。他用神经网络的比喻自嘲：「我的预训练里塞进了太多对估值的敏感」。次级毛病是「有时候可能太有耐心了」。（00:11:59–00:13:08）</p>
+<p><strong>Q: 观察你一周，什么最让你意外？</strong></p>
+<p>A: 是他的自律程度。他有一整套固定节律：每天、每周、每月、每季度各有一套组合复核流程，每九个月做一次白纸推演，每周四查内部人买卖。他的说法是，做高质量决策的前提是「正确的信息在正确的时间到你手上」，而这件事只能靠流程保证，不能靠灵感。他还点出关键区别：爱发表观点的知识分子和成功的基金经理，差别就在决策这一环。（00:13:41–00:14:21）</p>
+<p><strong>Q: 信息过载存在吗？你怎么把信息变成知识？</strong></p>
+<p>A: 存在，但高质量决策的一部分「就是知道什么信息在什么时候重要」。他借 Waitzkin 的能量刻度盘解释：多数高绩效者常年跑在六到七档，反而到不了十档；要到十档必须先深度放松。他的做法是在一天、一周、一个月里专门留出彻底放松的时段——看球、读书、滑雪、打游戏。睡前给潜意识下指令也是同一套逻辑：先降到零或一，第二天才能冲到十。（00:16:41–00:19:51）</p>
+<p><strong>Q: 如果让你给所有人编一份书单和课程？</strong></p>
+<p>A: 三部分：长知识、思想上的调皮捣蛋、惊叹与好奇。书目是《沙丘》、《文明》系列、《伊利亚特》、莎士比亚。《伊利亚特》必读的理由很硬：「几乎所有糟糕的决策，根子都在自负或者愤怒上」，阿喀琉斯和阿伽门农是标本。电子游戏也算课程——他最近在玩《暗黑破坏神 4》和《流放之路 2》，最爱《命运》。复杂游戏训练的是把 80% 注意力集中在一件事、20% 分散到另外 15 件事，外科医生和飞行员都吃这套。（00:20:05–00:23:22）</p>
+<p><strong>Q: 有什么大事是你最近改变了看法的？</strong></p>
+<p>A: 他逐渐意识到「文明和社会比我们以为的要脆弱得多」，尤其在美国，因为一路顺风顺水从没断过。他引伊本·赫勒敦的历史循环：艰难造就强者，好日子养出弱者，弱者又带来艰难时事。落到 AI 上，他的判断是：如果只是少数几家 AI 公司赢家通吃、长成 20 万亿到 60 万亿美元的公司，「我不觉得这对美国、对世界、对美国大多数公司是好事」；模型层面有健康竞争才是好事。（00:23:49–00:25:02）</p>
+<p><strong>Q: 你重仓，怎么防止自己对仓位产生感情？</strong></p>
+<p>A: 靠增量调仓。几乎总在重仓上一点一点加或减，先动 25 个基点，再 50，再 25。如果是 12% 的仓位两年没动，一次砍掉是重大心理事件；从 25bp 开始就只是贝叶斯更新的一小步。他要的是「观点坚定，但不固执」，在信念和灵活性之间找平衡。配套的制度是让分析师说「我错了」时毫无顾虑，唯一在意的是把价格输入和基本面输入分开——「价格不是基本面事实」。（00:25:28–00:27:51）</p>
+<p><strong>Q: 填空游戏里你怎么答？</strong></p>
+<p>A: 「如果看多 AI 的逻辑是错的，我最有可能错在」——超级智能带来的经济回报，或者技术扩散的速度。「投资里最重要又教不了的东西」——在你错得很惨的时候还能做出理性高质量决策的能力。他引导师 Jennifer（转录为 Jennifer Eurig，疑拼写误差）的话：「做投资，你要么早恐慌，要么晚加仓，两者绝不能混着来」，而他自认是晚加仓那类人。（00:28:16–00:29:49）</p>
+<h2>三、备忘</h2>
+<p><strong>关键数字</strong></p>
+<ul>
+<li>英伟达估值 ≈ 思科当年估值的 **10%–20%**（00:01:03）</li>
+<li>十年期美债收益率假设情景 **6%**；当下环境 **5%**（00:00:14、00:01:20）</li>
+<li>中国约 **85%** 的人对 AI 看法正面（00:01:57）</li>
+<li>戴尔夫妇给孩子的捐赠 **60 多亿美元**；设想的公司稀释比例 **0.1%**（00:02:49、00:03:09）</li>
+<li>人类最聪明者智商约 **230**；设想的超级智能 **500**；够用的模型门槛 **160**（00:04:09、00:04:22、00:06:07）</li>
+<li>2012 年基金持有特斯拉 **10%** 股份（00:12:17）</li>
+<li>人形机器人创造经济价值的时点：**2028 年 4 月**（约 18 个月后）（00:10:37–00:10:41）</li>
+<li>白纸推演周期 **每 9 个月**；内部人买卖检查 **每周四**（00:14:00、00:14:04）</li>
+<li>能量刻度盘：多数人常驻 **6–7 档**，目标 **10 档**（00:17:34–00:17:55）</li>
+<li>重仓调仓步长：**25 个基点**起（00:26:09）</li>
+<li>反面假设：少数 AI 公司长成 **20/30/40/50/60 万亿美元**（00:24:31–00:24:36）</li>
+<li>注意力配比：**80%** 集中 + **20%** 分散到另外 15 件事（00:22:16–00:22:21）</li>
+</ul>
+<p><strong>术语与人名（含转写校正）</strong></p>
+<ul>
+<li>Gavin Baker — Atreides Management 管理合伙人兼首席投资官（转录出现 Atridis / Atrellis / Atreides 三种拼法）</li>
+<li>Iliana Bouzali — 主持人，Morgan Stanley</li>
+<li>伊恩·班克斯（Iain M. Banks）「文明」系列 / Culture series——转录作「文明系列」</li>
+<li>伊本·赫勒敦（Ibn Khaldun）——转录作「赫勒敦」，历史循环论</li>
+<li>Joshua Waitzkin——转录作「Josh Wittgen」，《王者之旅》（Searching for Bobby Fischer）原型，著有《学习之道》（The Art of Learning）</li>
+<li>迈克尔·戴尔、郭士纳（Lou Gerstner）——「特朗普账户」（Trump accounts）</li>
+<li>杰夫·贝索斯——重工业上太空的乐观未来定义</li>
+<li>谷歌 RT 系列机器人模型——转录作「RTR」</li>
+<li>纳维-斯托克斯方程（Navier–Stokes）——他说自己也不清楚为什么这么重要，但模型在这类问题上有惊人发现（00:05:33）</li>
+<li>导师 Jennifer（转录为 Jennifer Eurig，疑拼写误差），曾在富达（转录作「复达」）任职，「管过的钱比历史上任何一位女性都多」（00:29:07–00:29:17）</li>
+</ul>
+<p><strong>值得回看的段落</strong></p>
+<ul>
+<li>00:00:24–00:01:55｜「任何能让 AI 慢下来的事都是好事」的完整论证，以及泡沫的定义</li>
+<li>00:03:44–00:05:28｜终极看空理由：超级智能回报的不可知性（智商 230 vs 500 vs 连续几年专注）</li>
+<li>00:06:27–00:07:31｜1941 年 12 月 8 日之后五年的类比，政策风险与 2028</li>
+<li>00:08:31–00:08:58｜小行星采矿与黄金供给</li>
+<li>00:13:52–00:14:21｜每天/每周/每月/每季度 + 每九个月白纸推演的完整流程</li>
+<li>00:17:20–00:19:51｜能量刻度盘、睡前设问、散步出决策</li>
+<li>00:24:04–00:24:43｜赫勒敦循环与「几家 60 万亿美元公司不是好事」</li>
+<li>00:26:02–00:26:36｜12% 仓位、25 个基点、贝叶斯更新</li>
+<li>00:28:16–00:29:49｜填空游戏与「要么早恐慌，要么晚加仓」</li>
+</ul>
+<p><strong>转录异常提示</strong></p>
+<ul>
+<li>00:10:00–00:10:16 有约 17 行重复的「我们下期见」，为 Whisper 对齐错误，随后 00:10:00 处时间戳回跳，实际内容是「一辆 4000 磅重……能跑到每小时 100 英里的车」。本笔记按语义复原，未引用该段重复文本。</li>
+<li>00:01:33「太阳能板也能铺垢」应为「铺够/铺满」；00:02:08「真理必教你们得以自由」为《约翰福音》8:32 的引文。</li>
+</ul>
+</main>
+<footer>跨国串门儿计划 · Gavin Baker · 32分钟 · 原稿日期 2026-12-10</footer>
+<script>
+(function(){
+ var reader=document.getElementById('reader');
+ var root=document.documentElement;
+ var base=null;
+ function baseSize(){ if(base===null){ base=parseFloat(getComputedStyle(reader).fontSize);} return base; }
+ function apply(v,label){
+   if(v==='auto'){ reader.style.fontSize=''; base=null; }
+   else { reader.style.fontSize=(baseSize()*parseFloat(v))+'px'; }
+   document.getElementById('cur').textContent='当前：'+label;
+   document.querySelectorAll('.ctrl button').forEach(function(b){
+     b.setAttribute('aria-pressed', b.dataset.size===v ? 'true':'false');
+   });
+ }
+ document.querySelectorAll('.ctrl button').forEach(function(b){
+   b.addEventListener('click',function(){ apply(b.dataset.size, b.textContent.trim()); });
+ });
+ window.addEventListener('keydown',function(e){
+   var idx=['auto','0.9','1','1.15','1.3','1.5'];
+   if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;
+   var cur=document.querySelector('.ctrl button[aria-pressed="true"]');
+   var i=idx.indexOf(cur?cur.dataset.size:'auto');
+   i=(e.key==='ArrowRight')?Math.min(idx.length-1,i+1):Math.max(0,i-1);
+   apply(idx[i], idx[i]==='auto'?'随宽度':Math.round(parseFloat(idx[i])*100)+'%');
+ });
+ // TOC
+ var ol=document.getElementById('toclist');
+ reader.querySelectorAll('h2').forEach(function(h,i){
+   if(!h.id) h.id='sec'+i;
+   var li=document.createElement('li');
+   var a=document.createElement('a'); a.href='#'+h.id; a.textContent=h.textContent;
+   li.appendChild(a); ol.appendChild(li);
+ });
+})();
+</script>
+</body>
+</html>
